@@ -16,6 +16,21 @@ A arquitetura segue o fluxo padrão de borda, roteamento, comutação e distribu
 Mostrar código
 Baixar SVG do diagrama
 
+[Internet / ISP] 
+       │
+       ▼
+[Modem ISP (Modo Bridge)]
+       │ (Link WAN)
+       ▼
+[Roteador MikroTik] ──► (DHCP, Firewall, NAT, VLANs)
+       │ (Trunk / LAN)
+       ▼
+[Switch D-Link GGS-1008G (8 Portas Gigabit)]
+       ├──► [Patch Panel 24 Portas] ──► Desktop PC (Escritório)
+       ├──► Wi-Fi Access Point (Teto / Corredor)
+       └──► Smart TV (Sala de Estar)
+
+
 🛠️ Lista de Equipamentos (Hardware)
 
 
@@ -79,3 +94,10 @@ Use o código com cuidado.
 
 Mostrar código
 Baixar SVG do diagrama
+
+├── docs/
+│   └── topologia-rack-9u.png   # Diagrama visual da instalação
+├── configs/
+│   └── mikrotik-backup.rsc     # Exportação das regras do RouterOS (sem senhas)
+├── docker-compose.yml          # Stack opcional de monitoramento e DNS
+└── README.md                   # Esta documentação
