@@ -1,6 +1,6 @@
 
 🏠 Infraestrutura de Rede Residencial (Rack 9U)
-![Topologia da Rede Residencial](docs/topologia-rack-9u.png)
+
 
 Este repositório contém a documentação completa, topologia física, plano de endereçamento e ferramentas de monitoramento para a infraestrutura de rede residencial baseada em um Rack de Parede 9U.
 
