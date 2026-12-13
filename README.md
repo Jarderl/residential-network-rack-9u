@@ -2,7 +2,7 @@
 🏠 Infraestrutura de Rede Residencial (Rack 9U)
 
 
-![Uploading topologia-rack-9u.png.png…]()
+![Uploading topologia-rack-9u.png]()
 
 
 
