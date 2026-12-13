@@ -1,5 +1,7 @@
 
 🏠 Infraestrutura de Rede Residencial (Rack 9U)
+
+
 ![Topologia da Rede Residencial](docs/topologia-rack-9u.png)
 
 
